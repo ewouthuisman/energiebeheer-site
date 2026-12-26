@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  font: 1.0625rem/1.65 system-ui, sans-serif;
+  background: light-dark(#fbfaf8, #161514);
+  color: light-dark(#23211e, #e8e5df);
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+h2 {
+  margin-top: 2.5rem;
+  font-size: 1.25rem;
+}
+
+a {
+  color: light-dark(#a3430f, #f0a070);
+}
